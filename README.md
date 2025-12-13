@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm hawon Seul</h1>
-<h3 align="center">Building Data-Driven Systems toward AI & Autonomous Driving AI Engineering Undergraduate Web · Database · AI · Autonomous Systems</h3>
+<h3 align="center">Building Data-Driven Systems toward AI & Autonomous Driving<h3>
+<h3> AI Engineering Undergraduate Web · Database · AI · Autonomous Systems</h3>
 
 - 📫 How to reach me **seulhawon@gmail.com**
 
