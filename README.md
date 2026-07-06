@@ -16,3 +16,7 @@
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=seulhawon0414&show_icons=true&locale=en&layout=compact" alt="seulhawon0414" /></p>
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=seulhawon0414&layout=compact&cache_seconds=1800" /> -->
 
+## 🤝 Collaborative Repositories
+
+### Development of a Pathfinding and Obstacle Detection App for the Visually Impaired
+- **Repository:** https://github.com/yeonjelee/opensource
