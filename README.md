@@ -6,7 +6,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/%ED%95%98%EC%9B%90-%EC%84%A4-66964738a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="설하원" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/hawon-seul-66964738a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="설하원" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
